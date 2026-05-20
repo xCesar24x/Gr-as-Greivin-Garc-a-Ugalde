@@ -1556,14 +1556,17 @@ button {
   gap: var(--space-3);
 }
 
-.footer__logo img {
-  height: 56px;
-  width: auto;
-  object-fit: contain;
-  background: white;
-  border-radius: var(--radius-md);
-  padding: 4px;
-  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4));
+.footer__logo-icon {
+  width: 52px;
+  height: 52px;
+  background: linear-gradient(135deg, var(--color-red), var(--color-red-dark));
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--color-white);
+  box-shadow: 0 4px 12px rgba(198, 40, 40, 0.35);
 }
 
 .footer__brand-text {
