@@ -1113,33 +1113,11 @@ button {
   position: relative;
 }
 
-.coverage__map-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-3);
-  padding: var(--space-8);
-  text-align: center;
-  color: var(--color-navy-muted);
-}
-
-.coverage__map-placeholder svg {
-  width: 64px;
-  height: 64px;
-  color: var(--color-red);
-}
-
-.coverage__map-placeholder p {
-  font-family: var(--font-heading);
-  font-weight: 700;
-  font-size: var(--text-xl);
-  color: var(--color-navy);
-}
-
-.coverage__map-placeholder span {
-  font-size: var(--text-sm);
-  color: var(--color-text-muted);
+.coverage__map iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: var(--radius-xl);
 }
 
 .coverage__info {
@@ -1582,7 +1560,10 @@ button {
   height: 56px;
   width: auto;
   object-fit: contain;
-  filter: brightness(0) invert(1) drop-shadow(0 2px 4px rgba(0,0,0,0.5));
+  background: white;
+  border-radius: var(--radius-md);
+  padding: 4px;
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4));
 }
 
 .footer__brand-text {
